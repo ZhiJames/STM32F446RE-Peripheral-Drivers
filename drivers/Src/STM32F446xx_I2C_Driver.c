@@ -221,6 +221,8 @@ void MasterSendData(I2C_Handle_t *pI2CHandle, uint32_t *pTxBuffer, uint32_t len,
 
 	//Generate the stop condition (P)
 	Generate_I2CStopCondition(pI2CHandle->pI2Cx);
+
+	//commit check
 }
 
 
