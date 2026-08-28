@@ -1,0 +1,12 @@
+# STM32CubeIDE build folders
+Debug/
+Release/
+
+# Eclipse workspace metadata
+.metadata/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
