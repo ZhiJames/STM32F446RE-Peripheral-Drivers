@@ -2,6 +2,11 @@
 
 This STM32CubeIDE project implements register-level GPIO and I²C drivers in C for the STM32F446RE. The GPIO examples use the onboard LED and user button on a NUCLEO-F446RE or external components.
 
+## Drivers
+
+- **GPIO** supports pin configuration, pin and port reads and writes, output toggling, and EXTI interrupt setup and handling.
+- **I²C** currently implements peripheral clock control, initialization, and a polling master transmit routine named `MasterSendData`. The transmit routine waits for status flags without a timeout. Receive support and an I²C application example are still pending, and several functions declared in the I²C header still need implementations.
+
 ## Project layout
 
 | Path | Contents |
@@ -30,8 +35,3 @@ This STM32CubeIDE project implements register-level GPIO and I²C drivers in C f
 | [External button interrupt](Src/004_GPIO_Interrupt_externalBtns.c) | PC2 button, PC3 LED | Uses EXTI2 to toggle the LED on both button edges. |
 
 For the external examples, wire the button between its input pin and GND. The input uses the internal pull-up. Wire the LED from its output pin to GND through a series resistor.
-
-## Driver status
-
-- **GPIO** supports pin configuration, pin and port reads and writes, output toggling, and EXTI interrupt setup and handling.
-- **I²C** currently implements peripheral clock control, initialization, and a polling master transmit routine named `MasterSendData`. The transmit routine waits for status flags without a timeout. Receive support and an I²C application example are still pending, and several functions declared in the I²C header still need implementations.
